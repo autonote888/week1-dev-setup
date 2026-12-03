@@ -1,0 +1,2 @@
+Reflection
+Overall, nothing in this task felt truly difficult, it just required extra care because I wanted to complete everything strictly according to the instructions, especially when setting the folder path in the terminal and configuring the Git display. Those minor adjustments were easily solved by following the Git commands step by step and double-checking each requirement. GitHub Copilot was also very helpful because once we understand the workflow or logic diagram, generating the Python code and managing the files in VS Code becomes very easy to understand.
