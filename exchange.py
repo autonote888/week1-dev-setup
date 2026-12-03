@@ -13,7 +13,7 @@ def main():
 
     won = rupiah * rate
     print(f"{rupiah:,.2f} IDR = {won:,.2f} KRW")
-
+    print(f"Exchange rate used: 1 IDR = {rate} KRW")
 
 if __name__ == "__main__":
     main()
